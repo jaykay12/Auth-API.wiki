@@ -6,7 +6,8 @@
 ---
 
 ### General Info:
- - Callback URL: `http://localhost:5000/oauth/callback/<PROVIDER>`
+ - Development Callback URL: `http://localhost:5000/oauth/callback/<PROVIDER>`
+ - Production Callback URL: `https://auth-api-flask.herokuapp.com/oauth/callback/<PROVIDER>` 
 
 ---
 
