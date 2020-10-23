@@ -40,29 +40,25 @@ Auth-API/
 
 ## Project Files
 
-- **service/start.sh**
+- **service/start.sh** : Bash file for loading env variables, initializing virtualenv, starting flask server & running the API
 
-- **service/run-tests.sh**
+- **service/run-tests.sh** :  Bash file for running unit tests
 
-- **service/api.env**
+- **service/api.env** : ENV Configuration file for loading dev, stg & test properties, not a part of git repo. Requires to be added during project build.
 
-- **service/app.py**
+- **service/app.py** Main file which runs the flask server & exposes the API.
 
-- **service/config.py**
+- **service/config.py** : Main Configuration file which loads env variables related to dev, stage, prod, testing & OAuth services for the python services in the form of classes.
 
-- **helper-guide.md**
+- **helper-guide.md** : File which contains instructions to build & run the API on local machine & deploy to production servers.
 
-- **LICENSE**
+- **Procfile** : File for explicitly declaring what command should be executed to start your app, required for Heroku deployment.
 
-- **Procfile**
+- **requirements.txt** : File used for specifying what python packages are required to run the API
 
-- **README.md**
+- **api/auth.db** : In-memory DB file of SQLite required for the dev environment. Not on git path, is created locally.
 
-- **requirements.txt**
-
-- **api/auth.db**
-
-- **api/log.conf**
+- **api/log.conf** : Configuration file for centralized logging of API logs.
 
 ---
 
