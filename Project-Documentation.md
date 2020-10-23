@@ -68,34 +68,34 @@ Auth-API/
 
 ## API Files
 
-- __init__.py
+- **__init__.py**
 
-- models.py
+- **models.py**
 
-- auth.py
+- **auth.py**
 
-- oauth.py
+- **oauth.py**
 
-- routes_auth.py
+- **routes_auth.py**
 
-- routes_oauth.py
+- **routes_oauth.py**
 
-- log.py
+- **log.py**
 
 ---
 
 ## Test Files
 
-- test_base.py
+- **test_base.py**
 
-- test_oauth.py
+- **test_oauth.py**
 
-- test_resource_access.py
+- **test_resource_access.py**
 
-- test_token_creation.py
+- **test_token_creation.py**
 
-- test_user_access.py
+- **test_user_access.py**
 
-- test_user_signup.py
+- **test_user_signup.py**
 
 ---
