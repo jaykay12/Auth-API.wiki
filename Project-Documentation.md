@@ -64,15 +64,43 @@ Auth-API/
 
 ## API Files
 
-- **__init__.py**
+- **__init__.py** : Main python file which loads DB based on SQLAlchemy & env configurations, creates a flask app, loads all routes & return the main authapp object which is imported from app.py
 
-- **models.py**
+- **models.py** : 
+Contains a model class `User` having
+   - data members as id, name, email, password_hash
+   - hash_password() : Hashes the password provided as argument
+   - verify_password() : Verifies the stored password_hash with the computed hash of provided password as argument
+   - generate_auth_token() : Creates an token with a fixed expiry time & dumps it in memory for matching
+   - verify_auth_token(): Verifies if the token passed as argument is stored in-memory & if it does, returns the data associated with it.
 
-- **auth.py**
+- **auth.py** : Initiases an HTTPBasicAuth() object & passes over.
 
-- **oauth.py**
+- **oauth.py** : 
+   - OAuthSignIn
+      - __init__() : Constructor, loads providers & their configurations
+      - authorize() : Abstract Methods
+      - callback() : Abstract Methods
+      - get_callback_url()
+      - load_provider() : Class Method
+      - get_provider() : Class Method
+   - FacebookSignIn
+      - Inherits from OAuthSignIn
+   - TwitterSignIn
+      - Inherits from OAuthSignIn
+   - GithubSignIn
+      - Inherits from OAuthSignIn
+   - GoogleSignIn
+      - Inherits from OAuthSignIn
+   - LinkedInSignIn
+      - Inherits from OAuthSignIn
 
 - **routes_auth.py**
+   - intro() : Serves GET:`/api/`
+   - register_user() : Serves POST:`/api/users/`
+   - get_user(): Serves GET: `/api/users/<int:id>`
+   - get_auth_token(): Serves GET: `/api/token`
+   - get_resource(): Serves GET: `api/resource`
 
 - **routes_oauth.py**
 
